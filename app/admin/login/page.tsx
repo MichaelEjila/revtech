@@ -1,3 +1,5 @@
+import Image from "next/image";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { LoginForm } from "@/components/login-form";
 import { getSession } from "@/lib/auth";
@@ -13,9 +15,9 @@ export default async function AdminLoginPage() {
     <>
       <header className="band compact">
         <div className="wrap" style={{ display: "block" }}>
-          <a className="logo" href="/"><img src="/nrs-logo.png" alt="Nigeria Revenue Service" width={164} height={48} /></a>
+          <Link className="logo" href="/"><Image src="/nrs-logo.png" alt="Nigeria Revenue Service" width={164} height={48} /></Link>
           <p className="meta pop">Planning hub · IT Strategy & Programme Management Office</p>
-          <h1><img className="rtlogo" src="/revtech-logo.png" alt="RevTech Summit 2027" width={440} height={116} /></h1>
+          <h1><Image className="rtlogo" src="/revtech-logo.png" alt="RevTech Summit 2027" width={440} height={116} /></h1>
           <p className="tag">Staff sign-in. The public Summit site is on the home page.</p>
         </div>
       </header>

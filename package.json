@@ -10,11 +10,18 @@
   },
   "dependencies": {
     "@libsql/client": "^0.15.15",
+    "@radix-ui/react-slot": "^1.5.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@zxing/browser": "^0.2.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.89.0",
     "next": "^15.5.7",
     "qrcode": "^1.5.4",
     "react": "^19.1.2",
     "react-dom": "^19.1.2",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
     "zod": "^3.25.76"
   },
   "devDependencies": {

@@ -1,3 +1,25 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css";
+@source ".";
+@source "../components";
+
+@theme inline {
+  --font-heading: var(--font-poppins), Tahoma, sans-serif;
+  --color-background: var(--bg);
+  --color-foreground: var(--ink);
+  --color-card: var(--card);
+  --color-muted: var(--soft);
+  --color-muted-foreground: var(--mut);
+  --color-border: var(--line);
+  --color-primary: var(--red);
+  --color-primary-foreground: #fbfbf8;
+  --color-accent: var(--tint);
+  --color-accent-foreground: var(--ink);
+  --color-ring: var(--red);
+  --radius-lg: 1rem;
+  --radius-md: 0.75rem;
+}
+
 :root {
   color-scheme: light;
   --bg: #f7f7f5;
